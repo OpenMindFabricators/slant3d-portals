@@ -1,0 +1,41 @@
+{
+  "id": "dice-tower-castle-spiral",
+  "name": "Castle Spiral Dice Tower for D&D & Tabletop RPGs",
+  "seller": "OpenMindFabricators",
+  "seller_profile_id": "a06ed6ce-d5e1-4324-8b08-d14ef90f25af",
+  "seller_profile_url": "https://teleportpod.com/portals/profile/a06ed6ce-d5e1-4324-8b08-d14ef90f25af",
+  "portal_uuid": "f72ed88e-5661-403b-9671-962d0afb594f",
+  "item_id": "5956",
+  "listing_url": "https://teleportpod.com/portal/f72ed88e-5661-403b-9671-962d0afb594f?item=5956",
+  "share_url_minimal": "https://teleportpod.com/portal/f72ed88e-5661-403b-9671-962d0afb594f?item=5956&template=minimal",
+  "status": "live",
+  "retail_price_usd": 68.0,
+  "options_count": 1,
+  "currency": "USD",
+  "production_cost_usd": null,
+  "design": {
+    "designer": "hirthwork (Dmitry Potapov)",
+    "source": "https://www.thingiverse.com/thing:3433643",
+    "license": "BSD-2-Clause"
+  },
+  "fulfillment": "Slant 3D Portals",
+  "images": [
+    "/workspace/slant3d-portals/mini.webp"
+  ],
+  "tracking_started": "2026-07-21",
+  "last_checked": "2026-07-21T00:00:00",
+  "sales_log": [],
+  "price_history": [
+    {"date": "2026-07-21", "retail_usd": 68.0, "note": "baseline"}
+  ],
+  "checks": [
+    {
+      "date": "2026-07-21",
+      "status": "live",
+      "retail_usd": 68.0,
+      "title_ok": true,
+      "profile_lists_product": true,
+      "notes": "Baseline public page check via web_extract"
+    }
+  ]
+}
